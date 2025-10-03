@@ -7,7 +7,7 @@
         "message": "WeFMCG Business Management Platform API",
         "version": "2.0.0",
         "status": "operational",
-        "timestamp": "2025-10-03T14:00:44.869564",
+        "timestamp": "2025-10-03T14:02:01.178535",
         "features": [
           "Authentication & User Management",
           "Vehicle Management",
@@ -16,14 +16,14 @@
           "Dashboard & Analytics"
         ]
       },
-      "timestamp": "2025-10-03T14:00:44.871501"
+      "timestamp": "2025-10-03T14:02:01.184947"
     },
     "health_check_detailed": {
       "success": true,
       "details": "Status: 200, Health: healthy",
       "response_data": {
         "status": "healthy",
-        "timestamp": "2025-10-03T14:00:44.880005",
+        "timestamp": "2025-10-03T14:02:01.193508",
         "version": "2.0.0",
         "database": {
           "status": "connected",
@@ -38,13 +38,13 @@
           "shop_service": "active"
         }
       },
-      "timestamp": "2025-10-03T14:00:44.883039"
+      "timestamp": "2025-10-03T14:02:01.196074"
     },
     "admin_login": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbkB3ZWZtY2cuY29tIiwicm9sZSI6IkFkbWluIiwidXNlcl9pZCI6ImYwOTRlMzY5LTU1ZmMtNGFmMi1iYmYwLTcyNGIxMGFkY2EyMiIsImV4cCI6MTc1OTU4NjQ0NX0.axhIO2ZTMgwdY0X7u_kZy1q157CXG8GD6vKAa7DBnXA",
+        "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbkB3ZWZtY2cuY29tIiwicm9sZSI6IkFkbWluIiwidXNlcl9pZCI6ImYwOTRlMzY5LTU1ZmMtNGFmMi1iYmYwLTcyNGIxMGFkY2EyMiIsImV4cCI6MTc1OTU4NjUyMX0.NmLUcXLgSkzodfUokKemAYepfxUYA5Tc7cG9fqV0l3A",
         "token_type": "bearer",
         "user": {
           "id": "f094e369-55fc-4af2-bbf0-724b10adca22",
@@ -57,10 +57,10 @@
           "is_active": true,
           "is_online": true,
           "created_at": "2025-10-03T13:10:50.613000",
-          "last_login": "2025-10-03T13:53:16.689000"
+          "last_login": "2025-10-03T14:00:45.154000"
         }
       },
-      "timestamp": "2025-10-03T14:00:45.162611"
+      "timestamp": "2025-10-03T14:02:01.486178"
     },
     "token_verification": {
       "success": true,
@@ -71,10 +71,10 @@
           "sub": "admin@wefmcg.com",
           "role": "Admin",
           "user_id": "f094e369-55fc-4af2-bbf0-724b10adca22",
-          "exp": 1759586445
+          "exp": 1759586521
         }
       },
-      "timestamp": "2025-10-03T14:00:45.170745"
+      "timestamp": "2025-10-03T14:02:01.536799"
     },
     "get_current_user": {
       "success": true,
@@ -90,58 +90,33 @@
         "is_active": true,
         "is_online": true,
         "created_at": "2025-10-03T13:10:50.613000",
-        "last_login": "2025-10-03T14:00:45.154000"
+        "last_login": "2025-10-03T14:02:01.441000"
       },
-      "timestamp": "2025-10-03T14:00:45.217530"
+      "timestamp": "2025-10-03T14:02:01.546257"
     },
     "user_registration": {
-      "success": false,
-      "details": "Status: 422",
+      "success": true,
+      "details": "Status: 200",
       "response_data": {
-        "detail": [
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "mobile_number"
-            ],
-            "msg": "Field required",
-            "input": {
-              "email": "testuser_20251003_140045@wefmcg.com",
-              "password": "TestPassword123",
-              "first_name": "Test",
-              "last_name": "User",
-              "phone": "9876543210",
-              "role": "Employee"
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          },
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "confirm_password"
-            ],
-            "msg": "Field required",
-            "input": {
-              "email": "testuser_20251003_140045@wefmcg.com",
-              "password": "TestPassword123",
-              "first_name": "Test",
-              "last_name": "User",
-              "phone": "9876543210",
-              "role": "Employee"
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          }
-        ]
+        "id": "26ea976b-6c9e-4faa-a3d8-d4563217bee9",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "testuser_20251003_140201@wefmcg.com",
+        "mobile_number": "9876543210",
+        "role": "Employee",
+        "address": null,
+        "is_active": true,
+        "is_online": false,
+        "created_at": "2025-10-03T14:02:01.789516",
+        "last_login": null
       },
-      "timestamp": "2025-10-03T14:00:45.223009"
+      "timestamp": "2025-10-03T14:02:01.834888"
     }
   },
   "user_management": {
     "get_all_users": {
       "success": true,
-      "details": "Status: 200, Users count: 3",
+      "details": "Status: 200, Users count: 4",
       "response_data": [
         {
           "id": "f094e369-55fc-4af2-bbf0-724b10adca22",
@@ -154,7 +129,7 @@
           "is_active": true,
           "is_online": true,
           "created_at": "2025-10-03T13:10:50.613000",
-          "last_login": "2025-10-03T14:00:45.154000"
+          "last_login": "2025-10-03T14:02:01.441000"
         },
         {
           "id": "e309df3e-c828-4d58-9bc1-1cbf03b725fe",
@@ -181,19 +156,39 @@
           "is_online": true,
           "created_at": "2025-10-03T13:35:09.368000",
           "last_login": "2025-10-03T13:35:16.892000"
+        },
+        {
+          "id": "26ea976b-6c9e-4faa-a3d8-d4563217bee9",
+          "first_name": "Test",
+          "last_name": "User",
+          "email": "testuser_20251003_140201@wefmcg.com",
+          "mobile_number": "9876543210",
+          "role": "Employee",
+          "address": null,
+          "is_active": true,
+          "is_online": false,
+          "created_at": "2025-10-03T14:02:01.789000",
+          "last_login": null
         }
       ],
-      "timestamp": "2025-10-03T14:00:45.271580"
+      "timestamp": "2025-10-03T14:02:01.865150"
     },
     "user_statistics": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "total_users": 3,
-        "active_users": 3,
+        "total_users": 4,
+        "active_users": 4,
         "inactive_users": 0,
         "online_users": 2,
         "recent_users": [
+          {
+            "id": "26ea976b-6c9e-4faa-a3d8-d4563217bee9",
+            "name": "Test User",
+            "email": "testuser_20251003_140201@wefmcg.com",
+            "role": "Employee",
+            "created_at": "2025-10-03T14:02:01.789000"
+          },
           {
             "id": "e93d80c3-eead-4091-a850-5896e9a3f662",
             "name": "admin3 admin2",
@@ -217,7 +212,7 @@
           }
         ]
       },
-      "timestamp": "2025-10-03T14:00:45.279607"
+      "timestamp": "2025-10-03T14:02:01.914673"
     },
     "search_users": {
       "success": true,
@@ -234,7 +229,7 @@
           "is_active": true,
           "is_online": true,
           "created_at": "2025-10-03T13:10:50.613000",
-          "last_login": "2025-10-03T14:00:45.154000"
+          "last_login": "2025-10-03T14:02:01.441000"
         },
         {
           "id": "e309df3e-c828-4d58-9bc1-1cbf03b725fe",
@@ -263,50 +258,25 @@
           "last_login": "2025-10-03T13:35:16.892000"
         }
       ],
-      "timestamp": "2025-10-03T14:00:45.285815"
+      "timestamp": "2025-10-03T14:02:01.963710"
     },
     "create_user": {
-      "success": false,
-      "details": "Status: 422",
+      "success": true,
+      "details": "Status: 200",
       "response_data": {
-        "detail": [
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "mobile_number"
-            ],
-            "msg": "Field required",
-            "input": {
-              "email": "newuser_20251003_140045@wefmcg.com",
-              "password": "NewUserPassword123",
-              "first_name": "New",
-              "last_name": "User",
-              "phone": "9876543211",
-              "role": "Employee"
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          },
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "confirm_password"
-            ],
-            "msg": "Field required",
-            "input": {
-              "email": "newuser_20251003_140045@wefmcg.com",
-              "password": "NewUserPassword123",
-              "first_name": "New",
-              "last_name": "User",
-              "phone": "9876543211",
-              "role": "Employee"
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          }
-        ]
+        "id": "1bc90cfd-8329-4ada-985f-fff4c6c616fa",
+        "first_name": "New",
+        "last_name": "User",
+        "email": "newuser_20251003_140201@wefmcg.com",
+        "mobile_number": "9876543211",
+        "role": "Employee",
+        "address": null,
+        "is_active": true,
+        "is_online": false,
+        "created_at": "2025-10-03T14:02:02.209105",
+        "last_login": null
       },
-      "timestamp": "2025-10-03T14:00:45.296063"
+      "timestamp": "2025-10-03T14:02:02.253579"
     }
   },
   "vehicle_management": {
@@ -314,7 +284,7 @@
       "success": true,
       "details": "Status: 200, Vehicles count: 0",
       "response_data": [],
-      "timestamp": "2025-10-03T14:00:45.345368"
+      "timestamp": "2025-10-03T14:02:02.263353"
     },
     "vehicle_statistics": {
       "success": true,
@@ -328,67 +298,47 @@
         "active_bookings": 0,
         "recent_bookings": 0
       },
-      "timestamp": "2025-10-03T14:00:45.352924"
+      "timestamp": "2025-10-03T14:02:02.312729"
     },
     "create_vehicle": {
-      "success": false,
-      "details": "Status: 422",
+      "success": true,
+      "details": "Status: 200",
       "response_data": {
-        "detail": [
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "make"
-            ],
-            "msg": "Field required",
-            "input": {
-              "registration_number": "TEST202510031400",
-              "vehicle_type": "Truck",
-              "model": "Test Model",
-              "capacity": "5 Tons",
-              "fuel_type": "Diesel",
-              "year": 2023,
-              "is_available": true
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          }
-        ]
+        "id": "4251f589-ab2a-4d9f-89a3-c722f9bd29a1",
+        "registration_number": "TEST202510031402",
+        "vehicle_type": "Truck",
+        "make": "Test Make",
+        "model": "Test Model",
+        "year": 2023,
+        "capacity": "5 Tons",
+        "is_available": true,
+        "created_at": "2025-10-03T14:02:02.319065",
+        "updated_at": "2025-10-03T14:02:02.319067"
       },
-      "timestamp": "2025-10-03T14:00:45.358441"
+      "timestamp": "2025-10-03T14:02:02.331856"
     },
     "get_all_drivers": {
       "success": true,
       "details": "Status: 200, Drivers count: 0",
       "response_data": [],
-      "timestamp": "2025-10-03T14:00:45.365000"
+      "timestamp": "2025-10-03T14:02:02.494705"
     },
     "create_driver": {
-      "success": false,
-      "details": "Status: 422",
+      "success": true,
+      "details": "Status: 200",
       "response_data": {
-        "detail": [
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "phone_number"
-            ],
-            "msg": "Field required",
-            "input": {
-              "first_name": "Test",
-              "last_name": "Driver",
-              "phone": "9876543212",
-              "license_number": "DL202510031400",
-              "license_expiry": "2025-12-31",
-              "experience_years": 5,
-              "is_available": true
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          }
-        ]
+        "id": "ddf592ba-6366-4fd8-8a4b-c1ce4f83c42a",
+        "first_name": "Test",
+        "last_name": "Driver",
+        "license_number": "DL202510031402",
+        "phone_number": "9876543212",
+        "email": "driver_20251003_140202@example.com",
+        "address": "Test Address",
+        "is_available": true,
+        "created_at": "2025-10-03T14:02:02.500235",
+        "updated_at": "2025-10-03T14:02:02.500236"
       },
-      "timestamp": "2025-10-03T14:00:45.371072"
+      "timestamp": "2025-10-03T14:02:02.528548"
     }
   },
   "job_management": {
@@ -481,13 +431,13 @@
           "updated_at": "2025-10-03T13:10:50.625000"
         }
       ],
-      "timestamp": "2025-10-03T14:00:45.378681"
+      "timestamp": "2025-10-03T14:02:02.536958"
     },
     "search_candidates": {
       "success": true,
       "details": "Status: 200, Results: 0",
       "response_data": [],
-      "timestamp": "2025-10-03T14:00:45.426862"
+      "timestamp": "2025-10-03T14:02:02.588705"
     },
     "job_statistics": {
       "success": true,
@@ -507,15 +457,15 @@
         },
         "top_skills": [
           {
-            "skill": "Supply Chain",
+            "skill": "POS",
             "count": 1
           },
           {
-            "skill": "Sales Strategy",
+            "skill": "Tally",
             "count": 1
           },
           {
-            "skill": "CRM",
+            "skill": "Customer Service",
             "count": 1
           },
           {
@@ -531,232 +481,81 @@
             "count": 1
           },
           {
-            "skill": "Customer Service",
+            "skill": "Sales Strategy",
             "count": 1
           },
           {
-            "skill": "Tally",
+            "skill": "Supply Chain",
             "count": 1
           },
           {
-            "skill": "POS",
+            "skill": "CRM",
             "count": 1
           }
         ]
       },
-      "timestamp": "2025-10-03T14:00:45.436382"
+      "timestamp": "2025-10-03T14:02:02.599196"
     },
     "create_candidate": {
-      "success": false,
-      "details": "Status: 422",
+      "success": true,
+      "details": "Status: 200",
       "response_data": {
-        "detail": [
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "phone_number"
-            ],
-            "msg": "Field required",
-            "input": {
-              "first_name": "Test",
-              "last_name": "Candidate",
-              "email": "candidate_20251003_140045@example.com",
-              "phone": "9876543213",
-              "location": "Mumbai",
-              "job_role": "Manager",
-              "experience_level": "Mid",
-              "skills": [
-                "Management",
-                "Leadership"
-              ],
-              "availability": "Available",
-              "expected_salary": 50000
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          },
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "current_location"
-            ],
-            "msg": "Field required",
-            "input": {
-              "first_name": "Test",
-              "last_name": "Candidate",
-              "email": "candidate_20251003_140045@example.com",
-              "phone": "9876543213",
-              "location": "Mumbai",
-              "job_role": "Manager",
-              "experience_level": "Mid",
-              "skills": [
-                "Management",
-                "Leadership"
-              ],
-              "availability": "Available",
-              "expected_salary": 50000
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          },
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "target_role"
-            ],
-            "msg": "Field required",
-            "input": {
-              "first_name": "Test",
-              "last_name": "Candidate",
-              "email": "candidate_20251003_140045@example.com",
-              "phone": "9876543213",
-              "location": "Mumbai",
-              "job_role": "Manager",
-              "experience_level": "Mid",
-              "skills": [
-                "Management",
-                "Leadership"
-              ],
-              "availability": "Available",
-              "expected_salary": 50000
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          },
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "experience_years"
-            ],
-            "msg": "Field required",
-            "input": {
-              "first_name": "Test",
-              "last_name": "Candidate",
-              "email": "candidate_20251003_140045@example.com",
-              "phone": "9876543213",
-              "location": "Mumbai",
-              "job_role": "Manager",
-              "experience_level": "Mid",
-              "skills": [
-                "Management",
-                "Leadership"
-              ],
-              "availability": "Available",
-              "expected_salary": 50000
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          },
-          {
-            "type": "enum",
-            "loc": [
-              "body",
-              "availability"
-            ],
-            "msg": "Input should be 'Immediate Joiner', '1 Month Notice', '2 Months Notice' or 'Negotiable'",
-            "input": "Available",
-            "ctx": {
-              "expected": "'Immediate Joiner', '1 Month Notice', '2 Months Notice' or 'Negotiable'"
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/enum"
-          }
-        ]
+        "id": "5bfb68a0-6d40-46a9-a225-db8ba01b3c3e",
+        "first_name": "Test",
+        "last_name": "Candidate",
+        "email": "candidate_20251003_140202@example.com",
+        "phone_number": "9876543213",
+        "current_location": "Mumbai",
+        "target_role": "Sales",
+        "experience_years": 3,
+        "experience_level": "1-3 years",
+        "key_skills": [
+          "Sales",
+          "Customer Service"
+        ],
+        "availability": "Immediate Joiner",
+        "current_company": "Test Company",
+        "current_position": null,
+        "target_salary": "50000",
+        "professional_summary": null,
+        "work_experience": [],
+        "education": [],
+        "certifications": [],
+        "profile_photo": null,
+        "is_shortlisted": false,
+        "created_at": "2025-10-03T14:02:02.605341",
+        "updated_at": "2025-10-03T14:02:02.605342"
       },
-      "timestamp": "2025-10-03T14:00:45.443125"
+      "timestamp": "2025-10-03T14:02:02.661635"
     },
     "get_all_job_postings": {
       "success": true,
       "details": "Status: 200, Job postings count: 0",
       "response_data": [],
-      "timestamp": "2025-10-03T14:00:45.448824"
+      "timestamp": "2025-10-03T14:02:02.724816"
     },
     "create_job_posting": {
-      "success": false,
-      "details": "Status: 422",
+      "success": true,
+      "details": "Status: 200",
       "response_data": {
-        "detail": [
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "company_name"
-            ],
-            "msg": "Field required",
-            "input": {
-              "title": "Test Job 20251003_140045",
-              "description": "This is a test job posting",
-              "job_role": "Manager",
-              "experience_level": "Mid",
-              "location": "Mumbai",
-              "salary_range": "40000-60000",
-              "requirements": [
-                "Management experience",
-                "Leadership skills"
-              ],
-              "is_active": true
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          },
-          {
-            "type": "enum",
-            "loc": [
-              "body",
-              "job_role"
-            ],
-            "msg": "Input should be 'Logistics', 'Sales', 'Billing', 'Delivery', 'Store Management', 'Inventory' or 'Customer Service'",
-            "input": "Manager",
-            "ctx": {
-              "expected": "'Logistics', 'Sales', 'Billing', 'Delivery', 'Store Management', 'Inventory' or 'Customer Service'"
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/enum"
-          },
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "experience_required"
-            ],
-            "msg": "Field required",
-            "input": {
-              "title": "Test Job 20251003_140045",
-              "description": "This is a test job posting",
-              "job_role": "Manager",
-              "experience_level": "Mid",
-              "location": "Mumbai",
-              "salary_range": "40000-60000",
-              "requirements": [
-                "Management experience",
-                "Leadership skills"
-              ],
-              "is_active": true
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          },
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "job_description"
-            ],
-            "msg": "Field required",
-            "input": {
-              "title": "Test Job 20251003_140045",
-              "description": "This is a test job posting",
-              "job_role": "Manager",
-              "experience_level": "Mid",
-              "location": "Mumbai",
-              "salary_range": "40000-60000",
-              "requirements": [
-                "Management experience",
-                "Leadership skills"
-              ],
-              "is_active": true
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          }
-        ]
+        "id": "7d53bb53-a4cf-4510-9ecf-95bd0a63e262",
+        "title": "Test Job 20251003_140202",
+        "company_name": "Test Company",
+        "job_role": "Sales",
+        "location": "Mumbai",
+        "experience_required": "1-3 years",
+        "skills_required": [
+          "Sales",
+          "Communication"
+        ],
+        "job_description": "This is a test job posting for sales role",
+        "salary_range": "40000-60000",
+        "is_active": true,
+        "posted_by": "f094e369-55fc-4af2-bbf0-724b10adca22",
+        "created_at": "2025-10-03T14:02:02.761157",
+        "updated_at": "2025-10-03T14:02:02.761158"
       },
-      "timestamp": "2025-10-03T14:00:45.455089"
+      "timestamp": "2025-10-03T14:02:02.814894"
     }
   },
   "shop_management": {
@@ -825,13 +624,13 @@
           "updated_at": "2025-10-03T13:10:50.638000"
         }
       ],
-      "timestamp": "2025-10-03T14:00:45.501933"
+      "timestamp": "2025-10-03T14:02:02.824586"
     },
     "search_shops": {
       "success": true,
       "details": "Status: 200, Results: 0",
       "response_data": [],
-      "timestamp": "2025-10-03T14:00:45.514359"
+      "timestamp": "2025-10-03T14:02:02.872978"
     },
     "shop_statistics": {
       "success": true,
@@ -848,7 +647,23 @@
         },
         "top_deals": [
           {
+            "category": "Laptops",
+            "count": 1
+          },
+          {
+            "category": "Accessories",
+            "count": 1
+          },
+          {
+            "category": "Mobile Phones",
+            "count": 1
+          },
+          {
             "category": "Clothing",
+            "count": 1
+          },
+          {
+            "category": "Dairy Products",
             "count": 1
           },
           {
@@ -866,67 +681,67 @@
           {
             "category": "Footwear",
             "count": 1
-          },
-          {
-            "category": "Laptops",
-            "count": 1
-          },
-          {
-            "category": "Accessories",
-            "count": 1
-          },
-          {
-            "category": "Mobile Phones",
-            "count": 1
-          },
-          {
-            "category": "Dairy Products",
-            "count": 1
           }
         ],
         "recommended_shops": 0,
         "not_recommended_shops": 0
       },
-      "timestamp": "2025-10-03T14:00:45.522824"
+      "timestamp": "2025-10-03T14:02:02.884769"
     },
     "create_shop": {
-      "success": false,
-      "details": "Status: 422",
+      "success": true,
+      "details": "Status: 200",
       "response_data": {
-        "detail": [
-          {
-            "type": "missing",
-            "loc": [
-              "body",
-              "phone_number"
-            ],
-            "msg": "Field required",
-            "input": {
-              "name": "Test Shop 20251003_140045",
-              "owner_name": "Test Owner",
-              "phone": "9876543214",
-              "email": "shop_20251003_140045@example.com",
-              "address": "Test Address",
-              "city": "Mumbai",
-              "state": "Maharashtra",
-              "pincode": "400001",
-              "gst_number": "GST202510031400",
-              "deals_with": [
-                "Electronics",
-                "Appliances"
-              ],
-              "is_active": true
-            },
-            "url": "https://errors.pydantic.dev/2.11/v/missing"
-          }
-        ]
+        "id": "8c8cb00e-72d1-4dea-9060-a3473bf1f21d",
+        "name": "Test Shop 20251003_140202",
+        "gst_number": "27AABCS202510031Z5",
+        "phone_number": "9876543214",
+        "address": "Test Address, Mumbai",
+        "deals_with": [
+          "Electronics",
+          "Appliances"
+        ],
+        "owner_name": "Test Owner",
+        "email": "shop_20251003_140202@example.com",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400001",
+        "is_active": true,
+        "created_at": "2025-10-03T14:02:02.889684",
+        "updated_at": "2025-10-03T14:02:02.889685"
       },
-      "timestamp": "2025-10-03T14:00:45.570298"
+      "timestamp": "2025-10-03T14:02:02.962394"
     },
     "get_shops_with_feedback": {
       "success": true,
-      "details": "Status: 200, Shops with feedback count: 3",
+      "details": "Status: 200, Shops with feedback count: 4",
       "response_data": [
+        {
+          "shop": {
+            "id": "8c8cb00e-72d1-4dea-9060-a3473bf1f21d",
+            "name": "Test Shop 20251003_140202",
+            "gst_number": "27AABCS202510031Z5",
+            "phone_number": "9876543214",
+            "address": "Test Address, Mumbai",
+            "deals_with": [
+              "Electronics",
+              "Appliances"
+            ],
+            "owner_name": "Test Owner",
+            "email": "shop_20251003_140202@example.com",
+            "city": "Mumbai",
+            "state": "Maharashtra",
+            "pincode": "400001",
+            "is_active": true,
+            "created_at": "2025-10-03T14:02:02.889000",
+            "updated_at": "2025-10-03T14:02:02.889000"
+          },
+          "total_feedbacks": 0,
+          "average_rating": null,
+          "positive_feedbacks": 0,
+          "negative_feedbacks": 0,
+          "neutral_feedbacks": 0
+        },
         {
           "shop": {
             "id": "9c2a04ce-5c9e-41eb-9740-b88760c30abf",
@@ -1009,21 +824,13 @@
           "neutral_feedbacks": 0
         }
       ],
-      "timestamp": "2025-10-03T14:00:45.578112"
+      "timestamp": "2025-10-03T14:02:02.971667"
     }
   },
   "summary": {
     "total_tests": 26,
-    "passed": 19,
-    "failed": 7,
-    "errors": [
-      "\u274c authentication - user_registration: FAILED - Status: 422",
-      "\u274c user_management - create_user: FAILED - Status: 422",
-      "\u274c vehicle_management - create_vehicle: FAILED - Status: 422",
-      "\u274c vehicle_management - create_driver: FAILED - Status: 422",
-      "\u274c job_management - create_candidate: FAILED - Status: 422",
-      "\u274c job_management - create_job_posting: FAILED - Status: 422",
-      "\u274c shop_management - create_shop: FAILED - Status: 422"
-    ]
+    "passed": 26,
+    "failed": 0,
+    "errors": []
   }
 }
