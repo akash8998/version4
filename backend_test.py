@@ -83,6 +83,9 @@ class WeFMCGAPITester:
     async def make_request(self, method: str, endpoint: str, data: Dict = None, 
                           headers: Dict = None, auth_required: bool = True) -> tuple:
         """Make HTTP request with proper error handling"""
+        # Remove /api prefix from endpoint since base_url already includes it
+        if endpoint.startswith('/api'):
+            endpoint = endpoint[4:]
         url = f"{self.base_url}{endpoint}"
         
         # Prepare headers
