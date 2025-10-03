@@ -314,11 +314,10 @@ class WeFMCGAPITester:
         vehicle_data = {
             "registration_number": f"TEST{datetime.now().strftime('%Y%m%d%H%M')}",
             "vehicle_type": "Truck",
+            "make": "Test Make",
             "model": "Test Model",
-            "capacity": "5 Tons",
-            "fuel_type": "Diesel",
             "year": 2023,
-            "is_available": True
+            "capacity": "5 Tons"
         }
         
         status, data = await self.make_request('POST', '/api/vehicles/', data=vehicle_data)
