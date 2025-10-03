@@ -265,9 +265,10 @@ class WeFMCGAPITester:
         user_data = {
             "email": f"newuser_{datetime.now().strftime('%Y%m%d_%H%M%S')}@wefmcg.com",
             "password": "NewUserPassword123",
+            "confirm_password": "NewUserPassword123",
             "first_name": "New",
             "last_name": "User",
-            "phone": "9876543211",
+            "mobile_number": "9876543211",
             "role": "Employee"
         }
         
