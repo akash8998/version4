@@ -215,61 +215,15 @@ const Dashboard = ({ user, onLogout }) => {
           </div>
         )}
 
-        {activeTab === 'users' && (
-          <div>
-            <h2 className="text-lg font-medium text-gray-900 mb-4">User Management</h2>
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              <StatCard title="Online Users" value={statistics.users?.online_users || 0} icon="🟢" />
-              <StatCard title="Inactive Users" value={statistics.users?.inactive_users || 0} icon="🔴" />
-              <StatCard title="Recent Registrations" value={statistics.users?.recent_users?.length || 0} icon="📝" />
-            </div>
-            <div className="mt-6 bg-white shadow rounded-lg p-6">
-              <p className="text-gray-600">User management features include creating users, resetting passwords, managing roles, and monitoring user activity.</p>
-            </div>
-          </div>
-        )}
+        {activeTab === 'users' && <UserManagement />}
 
-        {activeTab === 'vehicles' && (
-          <div>
-            <h2 className="text-lg font-medium text-gray-900 mb-4">Vehicle Management</h2>
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              <StatCard title="Available Vehicles" value={statistics.vehicles?.available_vehicles || 0} icon="✅" />
-              <StatCard title="Total Drivers" value={statistics.vehicles?.total_drivers || 0} icon="👨‍💼" />
-              <StatCard title="Active Bookings" value={statistics.vehicles?.active_bookings || 0} icon="📅" />
-            </div>
-            <div className="mt-6 bg-white shadow rounded-lg p-6">
-              <p className="text-gray-600">Vehicle management includes fleet tracking, driver management, booking system, and vehicle maintenance tracking.</p>
-            </div>
-          </div>
-        )}
+        {activeTab === 'vehicles' && <VehicleManagement />}
 
-        {activeTab === 'jobs' && (
-          <div>
-            <h2 className="text-lg font-medium text-gray-900 mb-4">Job & Talent Management</h2>
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              <StatCard title="Active Job Posts" value={statistics.jobs?.active_job_posts || 0} icon="📋" />
-              <StatCard title="Immediate Joiners" value={statistics.jobs?.immediate_joiners || 0} icon="⚡" />
-              <StatCard title="Recent Candidates" value={statistics.jobs?.recent_candidates || 0} icon="👤" />
-            </div>
-            <div className="mt-6 bg-white shadow rounded-lg p-6">
-              <p className="text-gray-600">Talent management features include candidate search with advanced filters, job posting management, and candidate shortlisting.</p>
-            </div>
-          </div>
-        )}
+        {activeTab === 'talent' && <TalentManagement />}
 
-        {activeTab === 'shops' && (
-          <div>
-            <h2 className="text-lg font-medium text-gray-900 mb-4">Shop Management</h2>
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              <StatCard title="Active Shops" value={statistics.shops?.active_shops || 0} icon="🏪" />
-              <StatCard title="New Feedback" value={statistics.shops?.new_feedback || 0} icon="📝" />
-              <StatCard title="Recommended" value={statistics.shops?.recommended_shops || 0} icon="👍" />
-            </div>
-            <div className="mt-6 bg-white shadow rounded-lg p-6">
-              <p className="text-gray-600">Shop management includes shop directory with GST details, feedback and rating system, and business relationship management.</p>
-            </div>
-          </div>
-        )}
+        {activeTab === 'shops' && <ShopManagement />}
+
+        {activeTab === 'forum' && <DiscussionForum currentUser={user} />}
       </main>
     </div>
   );
