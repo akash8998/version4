@@ -348,11 +348,10 @@ class WeFMCGAPITester:
         driver_data = {
             "first_name": "Test",
             "last_name": "Driver",
-            "phone": "9876543212",
+            "phone_number": "9876543212",
             "license_number": f"DL{datetime.now().strftime('%Y%m%d%H%M')}",
-            "license_expiry": "2025-12-31",
-            "experience_years": 5,
-            "is_available": True
+            "email": f"driver_{datetime.now().strftime('%Y%m%d_%H%M%S')}@example.com",
+            "address": "Test Address"
         }
         
         status, data = await self.make_request('POST', '/api/vehicles/drivers/', data=driver_data)
