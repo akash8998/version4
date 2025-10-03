@@ -410,13 +410,14 @@ class WeFMCGAPITester:
             "first_name": "Test",
             "last_name": "Candidate",
             "email": f"candidate_{datetime.now().strftime('%Y%m%d_%H%M%S')}@example.com",
-            "phone": "9876543213",
-            "location": "Mumbai",
-            "job_role": "Manager",
-            "experience_level": "Mid",
-            "skills": ["Management", "Leadership"],
-            "availability": "Available",
-            "expected_salary": 50000
+            "phone_number": "9876543213",
+            "current_location": "Mumbai",
+            "target_role": "Sales",
+            "experience_years": 3,
+            "key_skills": ["Sales", "Customer Service"],
+            "availability": "Immediate Joiner",
+            "current_company": "Test Company",
+            "target_salary": "50000"
         }
         
         status, data = await self.make_request('POST', '/api/jobs/candidates/', data=candidate_data)
