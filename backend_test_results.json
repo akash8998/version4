@@ -1,0 +1,42 @@
+{
+  "authentication": {
+    "health_check_root": {
+      "success": false,
+      "details": "Status: 404",
+      "response_data": {
+        "detail": "Not Found"
+      },
+      "timestamp": "2025-10-03T14:00:18.827002"
+    },
+    "health_check_detailed": {
+      "success": false,
+      "details": "Status: 404, Health: None",
+      "response_data": {
+        "detail": "Not Found"
+      },
+      "timestamp": "2025-10-03T14:00:18.835639"
+    },
+    "admin_login": {
+      "success": false,
+      "details": "Status: 404",
+      "response_data": {
+        "detail": "Not Found"
+      },
+      "timestamp": "2025-10-03T14:00:18.883035"
+    }
+  },
+  "user_management": {},
+  "vehicle_management": {},
+  "job_management": {},
+  "shop_management": {},
+  "summary": {
+    "total_tests": 3,
+    "passed": 0,
+    "failed": 3,
+    "errors": [
+      "\u274c authentication - health_check_root: FAILED - Status: 404",
+      "\u274c authentication - health_check_detailed: FAILED - Status: 404, Health: None",
+      "\u274c authentication - admin_login: FAILED - Status: 404"
+    ]
+  }
+}
