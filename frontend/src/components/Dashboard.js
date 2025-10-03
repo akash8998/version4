@@ -1,5 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
+import UserManagement from './UserManagement';
+import VehicleManagement from './VehicleManagement';
+import TalentManagement from './TalentManagement';
+import ShopManagement from './ShopManagement';
+import DiscussionForum from './DiscussionForum';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
