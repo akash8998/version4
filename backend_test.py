@@ -202,9 +202,10 @@ class WeFMCGAPITester:
         registration_data = {
             "email": f"testuser_{datetime.now().strftime('%Y%m%d_%H%M%S')}@wefmcg.com",
             "password": "TestPassword123",
+            "confirm_password": "TestPassword123",
             "first_name": "Test",
             "last_name": "User",
-            "phone": "9876543210",
+            "mobile_number": "9876543210",
             "role": "Employee"
         }
         
