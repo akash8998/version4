@@ -4,7 +4,7 @@
 
 **WeFMCG** is a comprehensive business management platform with complete authentication system, user registration, and multi-module functionality.
 
-**Live Application URL:** https://wefmcg-v2.preview.emergentagent.com
+**Live Application URL:** https://fmcg-dashboard-1.preview.emergentagent.com
 
 ---
 
@@ -405,4 +405,4 @@ curl -X GET https://your-app-url/api/users/ \
 
 **✅ WeFMCG Platform is fully functional and ready for production use!**
 
-**Login and test at:** https://wefmcg-v2.preview.emergentagent.com
+**Login and test at:** https://fmcg-dashboard-1.preview.emergentagent.com
