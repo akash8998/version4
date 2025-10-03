@@ -447,13 +447,13 @@ class WeFMCGAPITester:
         
         job_data = {
             "title": f"Test Job {datetime.now().strftime('%Y%m%d_%H%M%S')}",
-            "description": "This is a test job posting",
-            "job_role": "Manager",
-            "experience_level": "Mid",
+            "company_name": "Test Company",
+            "job_role": "Sales",
             "location": "Mumbai",
-            "salary_range": "40000-60000",
-            "requirements": ["Management experience", "Leadership skills"],
-            "is_active": True
+            "experience_required": "1-3 years",
+            "skills_required": ["Sales", "Communication"],
+            "job_description": "This is a test job posting for sales role",
+            "salary_range": "40000-60000"
         }
         
         status, data = await self.make_request('POST', '/api/jobs/postings/', data=job_data)
