@@ -510,16 +510,15 @@ class WeFMCGAPITester:
         
         shop_data = {
             "name": f"Test Shop {datetime.now().strftime('%Y%m%d_%H%M%S')}",
+            "gst_number": f"27AABCS{datetime.now().strftime('%Y%m%d')}1Z5",
+            "phone_number": "9876543214",
+            "address": "Test Address, Mumbai",
+            "deals_with": ["Electronics", "Appliances"],
             "owner_name": "Test Owner",
-            "phone": "9876543214",
             "email": f"shop_{datetime.now().strftime('%Y%m%d_%H%M%S')}@example.com",
-            "address": "Test Address",
             "city": "Mumbai",
             "state": "Maharashtra",
-            "pincode": "400001",
-            "gst_number": f"GST{datetime.now().strftime('%Y%m%d%H%M')}",
-            "deals_with": ["Electronics", "Appliances"],
-            "is_active": True
+            "pincode": "400001"
         }
         
         status, data = await self.make_request('POST', '/api/shops/', data=shop_data)
