@@ -542,6 +542,46 @@ class WeFMCGAPITester:
         
         return success
     
+    # ==================== SECURITY TESTS ====================
+    
+    async def test_unauthorized_access(self):
+        """Test accessing protected endpoints without authentication"""
+        logger.info("🔒 Testing Unauthorized Access...")
+        
+        # Temporarily remove auth token
+        original_token = self.auth_token
+        self.auth_token = None
+        
+        status, data = await self.make_request('GET', '/users/')
+        success = status == 401  # Should be unauthorized
+        
+        # Restore auth token
+        self.auth_token = original_token
+        
+        self.log_test_result('security', 'unauthorized_access', success, 
+                           f"Status: {status} (Expected 401)", data)
+        
+        return success
+    
+    async def test_role_based_access(self):
+        """Test role-based access control"""
+        logger.info("🛡️ Testing Role-Based Access Control...")
+        
+        # Test with invalid token
+        original_token = self.auth_token
+        self.auth_token = "invalid_token"
+        
+        status, data = await self.make_request('GET', '/users/')
+        success = status in [401, 403]  # Should be unauthorized or forbidden
+        
+        # Restore auth token
+        self.auth_token = original_token
+        
+        self.log_test_result('security', 'role_based_access', success, 
+                           f"Status: {status} (Expected 401/403)", data)
+        
+        return success
+
     # ==================== MAIN TEST RUNNER ====================
     
     async def run_all_tests(self):
