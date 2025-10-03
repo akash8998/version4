@@ -122,13 +122,14 @@ const Dashboard = ({ user, onLogout }) => {
       {/* Navigation Tabs */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6">
         <div className="border-b border-gray-200">
-          <nav className="-mb-px flex space-x-8">
+          <nav className="-mb-px flex space-x-8 overflow-x-auto">
             {[
               { key: 'overview', label: 'Overview' },
-              { key: 'users', label: 'Users' },
-              { key: 'vehicles', label: 'Vehicles' },
-              { key: 'jobs', label: 'Jobs & Talent' },
-              { key: 'shops', label: 'Shops' }
+              { key: 'users', label: 'User Management' },
+              { key: 'vehicles', label: 'Vehicle Management' },
+              { key: 'talent', label: 'Talent Management' },
+              { key: 'shops', label: 'Shop Management' },
+              { key: 'forum', label: 'Discussion Forum' }
             ].map((tab) => (
               <button
                 key={tab.key}
