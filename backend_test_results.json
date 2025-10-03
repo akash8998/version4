@@ -7,7 +7,7 @@
         "message": "WeFMCG Business Management Platform API",
         "version": "2.0.0",
         "status": "operational",
-        "timestamp": "2025-10-03T14:02:01.178535",
+        "timestamp": "2025-10-03T14:02:30.095937",
         "features": [
           "Authentication & User Management",
           "Vehicle Management",
@@ -16,14 +16,14 @@
           "Dashboard & Analytics"
         ]
       },
-      "timestamp": "2025-10-03T14:02:01.184947"
+      "timestamp": "2025-10-03T14:02:30.098620"
     },
     "health_check_detailed": {
       "success": true,
       "details": "Status: 200, Health: healthy",
       "response_data": {
         "status": "healthy",
-        "timestamp": "2025-10-03T14:02:01.193508",
+        "timestamp": "2025-10-03T14:02:30.105993",
         "version": "2.0.0",
         "database": {
           "status": "connected",
@@ -38,13 +38,13 @@
           "shop_service": "active"
         }
       },
-      "timestamp": "2025-10-03T14:02:01.196074"
+      "timestamp": "2025-10-03T14:02:30.108388"
     },
     "admin_login": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbkB3ZWZtY2cuY29tIiwicm9sZSI6IkFkbWluIiwidXNlcl9pZCI6ImYwOTRlMzY5LTU1ZmMtNGFmMi1iYmYwLTcyNGIxMGFkY2EyMiIsImV4cCI6MTc1OTU4NjUyMX0.NmLUcXLgSkzodfUokKemAYepfxUYA5Tc7cG9fqV0l3A",
+        "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbkB3ZWZtY2cuY29tIiwicm9sZSI6IkFkbWluIiwidXNlcl9pZCI6ImYwOTRlMzY5LTU1ZmMtNGFmMi1iYmYwLTcyNGIxMGFkY2EyMiIsImV4cCI6MTc1OTU4NjU1MH0.CUpUwktMAoNJCnrQU16u2EWbj2oty-SzrkVKmP58e6g",
         "token_type": "bearer",
         "user": {
           "id": "f094e369-55fc-4af2-bbf0-724b10adca22",
@@ -57,10 +57,10 @@
           "is_active": true,
           "is_online": true,
           "created_at": "2025-10-03T13:10:50.613000",
-          "last_login": "2025-10-03T14:00:45.154000"
+          "last_login": "2025-10-03T14:02:01.441000"
         }
       },
-      "timestamp": "2025-10-03T14:02:01.486178"
+      "timestamp": "2025-10-03T14:02:30.359237"
     },
     "token_verification": {
       "success": true,
@@ -71,10 +71,10 @@
           "sub": "admin@wefmcg.com",
           "role": "Admin",
           "user_id": "f094e369-55fc-4af2-bbf0-724b10adca22",
-          "exp": 1759586521
+          "exp": 1759586550
         }
       },
-      "timestamp": "2025-10-03T14:02:01.536799"
+      "timestamp": "2025-10-03T14:02:30.370149"
     },
     "get_current_user": {
       "success": true,
@@ -90,33 +90,33 @@
         "is_active": true,
         "is_online": true,
         "created_at": "2025-10-03T13:10:50.613000",
-        "last_login": "2025-10-03T14:02:01.441000"
+        "last_login": "2025-10-03T14:02:30.355000"
       },
-      "timestamp": "2025-10-03T14:02:01.546257"
+      "timestamp": "2025-10-03T14:02:30.384701"
     },
     "user_registration": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "id": "26ea976b-6c9e-4faa-a3d8-d4563217bee9",
+        "id": "bc7edcd4-84b2-41f4-ad27-528590cef4cd",
         "first_name": "Test",
         "last_name": "User",
-        "email": "testuser_20251003_140201@wefmcg.com",
+        "email": "testuser_20251003_140230@wefmcg.com",
         "mobile_number": "9876543210",
         "role": "Employee",
         "address": null,
         "is_active": true,
         "is_online": false,
-        "created_at": "2025-10-03T14:02:01.789516",
+        "created_at": "2025-10-03T14:02:30.626828",
         "last_login": null
       },
-      "timestamp": "2025-10-03T14:02:01.834888"
+      "timestamp": "2025-10-03T14:02:30.630392"
     }
   },
   "user_management": {
     "get_all_users": {
       "success": true,
-      "details": "Status: 200, Users count: 4",
+      "details": "Status: 200, Users count: 6",
       "response_data": [
         {
           "id": "f094e369-55fc-4af2-bbf0-724b10adca22",
@@ -129,7 +129,7 @@
           "is_active": true,
           "is_online": true,
           "created_at": "2025-10-03T13:10:50.613000",
-          "last_login": "2025-10-03T14:02:01.441000"
+          "last_login": "2025-10-03T14:02:30.355000"
         },
         {
           "id": "e309df3e-c828-4d58-9bc1-1cbf03b725fe",
@@ -169,19 +169,59 @@
           "is_online": false,
           "created_at": "2025-10-03T14:02:01.789000",
           "last_login": null
+        },
+        {
+          "id": "1bc90cfd-8329-4ada-985f-fff4c6c616fa",
+          "first_name": "New",
+          "last_name": "User",
+          "email": "newuser_20251003_140201@wefmcg.com",
+          "mobile_number": "9876543211",
+          "role": "Employee",
+          "address": null,
+          "is_active": true,
+          "is_online": false,
+          "created_at": "2025-10-03T14:02:02.209000",
+          "last_login": null
+        },
+        {
+          "id": "bc7edcd4-84b2-41f4-ad27-528590cef4cd",
+          "first_name": "Test",
+          "last_name": "User",
+          "email": "testuser_20251003_140230@wefmcg.com",
+          "mobile_number": "9876543210",
+          "role": "Employee",
+          "address": null,
+          "is_active": true,
+          "is_online": false,
+          "created_at": "2025-10-03T14:02:30.626000",
+          "last_login": null
         }
       ],
-      "timestamp": "2025-10-03T14:02:01.865150"
+      "timestamp": "2025-10-03T14:02:30.643295"
     },
     "user_statistics": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "total_users": 4,
-        "active_users": 4,
+        "total_users": 6,
+        "active_users": 6,
         "inactive_users": 0,
         "online_users": 2,
         "recent_users": [
+          {
+            "id": "bc7edcd4-84b2-41f4-ad27-528590cef4cd",
+            "name": "Test User",
+            "email": "testuser_20251003_140230@wefmcg.com",
+            "role": "Employee",
+            "created_at": "2025-10-03T14:02:30.626000"
+          },
+          {
+            "id": "1bc90cfd-8329-4ada-985f-fff4c6c616fa",
+            "name": "New User",
+            "email": "newuser_20251003_140201@wefmcg.com",
+            "role": "Employee",
+            "created_at": "2025-10-03T14:02:02.209000"
+          },
           {
             "id": "26ea976b-6c9e-4faa-a3d8-d4563217bee9",
             "name": "Test User",
@@ -202,17 +242,10 @@
             "email": "akashjain771@gmail.com",
             "role": "Company",
             "created_at": "2025-10-03T13:34:19.121000"
-          },
-          {
-            "id": "f094e369-55fc-4af2-bbf0-724b10adca22",
-            "name": "Admin User",
-            "email": "admin@wefmcg.com",
-            "role": "Admin",
-            "created_at": "2025-10-03T13:10:50.613000"
           }
         ]
       },
-      "timestamp": "2025-10-03T14:02:01.914673"
+      "timestamp": "2025-10-03T14:02:30.653034"
     },
     "search_users": {
       "success": true,
@@ -229,7 +262,7 @@
           "is_active": true,
           "is_online": true,
           "created_at": "2025-10-03T13:10:50.613000",
-          "last_login": "2025-10-03T14:02:01.441000"
+          "last_login": "2025-10-03T14:02:30.355000"
         },
         {
           "id": "e309df3e-c828-4d58-9bc1-1cbf03b725fe",
@@ -258,94 +291,129 @@
           "last_login": "2025-10-03T13:35:16.892000"
         }
       ],
-      "timestamp": "2025-10-03T14:02:01.963710"
+      "timestamp": "2025-10-03T14:02:30.660708"
     },
     "create_user": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "id": "1bc90cfd-8329-4ada-985f-fff4c6c616fa",
+        "id": "79221754-23d1-4b42-af05-397303270eb1",
         "first_name": "New",
         "last_name": "User",
-        "email": "newuser_20251003_140201@wefmcg.com",
+        "email": "newuser_20251003_140230@wefmcg.com",
         "mobile_number": "9876543211",
         "role": "Employee",
         "address": null,
         "is_active": true,
         "is_online": false,
-        "created_at": "2025-10-03T14:02:02.209105",
+        "created_at": "2025-10-03T14:02:30.903312",
         "last_login": null
       },
-      "timestamp": "2025-10-03T14:02:02.253579"
+      "timestamp": "2025-10-03T14:02:30.948117"
     }
   },
   "vehicle_management": {
     "get_all_vehicles": {
       "success": true,
-      "details": "Status: 200, Vehicles count: 0",
-      "response_data": [],
-      "timestamp": "2025-10-03T14:02:02.263353"
+      "details": "Status: 200, Vehicles count: 1",
+      "response_data": [
+        {
+          "id": "4251f589-ab2a-4d9f-89a3-c722f9bd29a1",
+          "registration_number": "TEST202510031402",
+          "vehicle_type": "Truck",
+          "make": "Test Make",
+          "model": "Test Model",
+          "year": 2023,
+          "capacity": "5 Tons",
+          "is_available": true,
+          "created_at": "2025-10-03T14:02:02.319000",
+          "updated_at": "2025-10-03T14:02:02.319000"
+        }
+      ],
+      "timestamp": "2025-10-03T14:02:30.956112"
     },
     "vehicle_statistics": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "total_vehicles": 0,
-        "available_vehicles": 0,
-        "total_drivers": 0,
-        "available_drivers": 0,
+        "total_vehicles": 1,
+        "available_vehicles": 1,
+        "total_drivers": 1,
+        "available_drivers": 1,
         "total_bookings": 0,
         "active_bookings": 0,
         "recent_bookings": 0
       },
-      "timestamp": "2025-10-03T14:02:02.312729"
+      "timestamp": "2025-10-03T14:02:31.005066"
     },
     "create_vehicle": {
-      "success": true,
-      "details": "Status: 200",
+      "success": false,
+      "details": "Status: 400",
       "response_data": {
-        "id": "4251f589-ab2a-4d9f-89a3-c722f9bd29a1",
-        "registration_number": "TEST202510031402",
-        "vehicle_type": "Truck",
-        "make": "Test Make",
-        "model": "Test Model",
-        "year": 2023,
-        "capacity": "5 Tons",
-        "is_available": true,
-        "created_at": "2025-10-03T14:02:02.319065",
-        "updated_at": "2025-10-03T14:02:02.319067"
+        "detail": "Vehicle with this registration number already exists"
       },
-      "timestamp": "2025-10-03T14:02:02.331856"
+      "timestamp": "2025-10-03T14:02:31.013722"
     },
     "get_all_drivers": {
       "success": true,
-      "details": "Status: 200, Drivers count: 0",
-      "response_data": [],
-      "timestamp": "2025-10-03T14:02:02.494705"
+      "details": "Status: 200, Drivers count: 1",
+      "response_data": [
+        {
+          "id": "ddf592ba-6366-4fd8-8a4b-c1ce4f83c42a",
+          "first_name": "Test",
+          "last_name": "Driver",
+          "license_number": "DL202510031402",
+          "phone_number": "9876543212",
+          "email": "driver_20251003_140202@example.com",
+          "address": "Test Address",
+          "is_available": true,
+          "created_at": "2025-10-03T14:02:02.500000",
+          "updated_at": "2025-10-03T14:02:02.500000"
+        }
+      ],
+      "timestamp": "2025-10-03T14:02:31.022765"
     },
     "create_driver": {
-      "success": true,
-      "details": "Status: 200",
+      "success": false,
+      "details": "Status: 400",
       "response_data": {
-        "id": "ddf592ba-6366-4fd8-8a4b-c1ce4f83c42a",
-        "first_name": "Test",
-        "last_name": "Driver",
-        "license_number": "DL202510031402",
-        "phone_number": "9876543212",
-        "email": "driver_20251003_140202@example.com",
-        "address": "Test Address",
-        "is_available": true,
-        "created_at": "2025-10-03T14:02:02.500235",
-        "updated_at": "2025-10-03T14:02:02.500236"
+        "detail": "Driver with this license number already exists"
       },
-      "timestamp": "2025-10-03T14:02:02.528548"
+      "timestamp": "2025-10-03T14:02:31.071016"
     }
   },
   "job_management": {
     "get_all_candidates": {
       "success": true,
-      "details": "Status: 200, Candidates count: 3",
+      "details": "Status: 200, Candidates count: 4",
       "response_data": [
+        {
+          "id": "5bfb68a0-6d40-46a9-a225-db8ba01b3c3e",
+          "first_name": "Test",
+          "last_name": "Candidate",
+          "email": "candidate_20251003_140202@example.com",
+          "phone_number": "9876543213",
+          "current_location": "Mumbai",
+          "target_role": "Sales",
+          "experience_years": 3,
+          "experience_level": "1-3 years",
+          "key_skills": [
+            "Sales",
+            "Customer Service"
+          ],
+          "availability": "Immediate Joiner",
+          "current_company": "Test Company",
+          "current_position": null,
+          "target_salary": "50000",
+          "professional_summary": null,
+          "work_experience": [],
+          "education": [],
+          "certifications": [],
+          "profile_photo": null,
+          "is_shortlisted": false,
+          "created_at": "2025-10-03T14:02:02.605000",
+          "updated_at": "2025-10-03T14:02:02.605000"
+        },
         {
           "id": "8a405179-d814-4951-ba50-0c515d3b0a78",
           "first_name": "Priya",
@@ -431,31 +499,59 @@
           "updated_at": "2025-10-03T13:10:50.625000"
         }
       ],
-      "timestamp": "2025-10-03T14:02:02.536958"
+      "timestamp": "2025-10-03T14:02:31.082581"
     },
     "search_candidates": {
       "success": true,
       "details": "Status: 200, Results: 0",
       "response_data": [],
-      "timestamp": "2025-10-03T14:02:02.588705"
+      "timestamp": "2025-10-03T14:02:31.090093"
     },
     "job_statistics": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "total_candidates": 3,
+        "total_candidates": 4,
         "shortlisted_candidates": 0,
-        "active_job_posts": 0,
-        "total_job_posts": 0,
-        "recent_candidates": 3,
-        "immediate_joiners": 2,
+        "active_job_posts": 1,
+        "total_job_posts": 1,
+        "recent_candidates": 4,
+        "immediate_joiners": 3,
         "experience_breakdown": {
           "0-1 years": 0,
-          "1-3 years": 2,
+          "1-3 years": 3,
           "3-5 years": 1,
           "5+ years": 0
         },
         "top_skills": [
+          {
+            "skill": "Customer Service",
+            "count": 2
+          },
+          {
+            "skill": "Inventory Control",
+            "count": 1
+          },
+          {
+            "skill": "CRM",
+            "count": 1
+          },
+          {
+            "skill": "Supply Chain",
+            "count": 1
+          },
+          {
+            "skill": "Sales Strategy",
+            "count": 1
+          },
+          {
+            "skill": "Warehouse Management",
+            "count": 1
+          },
+          {
+            "skill": "Sales",
+            "count": 1
+          },
           {
             "skill": "POS",
             "count": 1
@@ -465,45 +561,21 @@
             "count": 1
           },
           {
-            "skill": "Customer Service",
-            "count": 1
-          },
-          {
             "skill": "MS Excel",
-            "count": 1
-          },
-          {
-            "skill": "Inventory Control",
-            "count": 1
-          },
-          {
-            "skill": "Warehouse Management",
-            "count": 1
-          },
-          {
-            "skill": "Sales Strategy",
-            "count": 1
-          },
-          {
-            "skill": "Supply Chain",
-            "count": 1
-          },
-          {
-            "skill": "CRM",
             "count": 1
           }
         ]
       },
-      "timestamp": "2025-10-03T14:02:02.599196"
+      "timestamp": "2025-10-03T14:02:31.099466"
     },
     "create_candidate": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "id": "5bfb68a0-6d40-46a9-a225-db8ba01b3c3e",
+        "id": "2d44024b-1d1b-4596-a9a2-c95d90f3462a",
         "first_name": "Test",
         "last_name": "Candidate",
-        "email": "candidate_20251003_140202@example.com",
+        "email": "candidate_20251003_140231@example.com",
         "phone_number": "9876543213",
         "current_location": "Mumbai",
         "target_role": "Sales",
@@ -523,23 +595,42 @@
         "certifications": [],
         "profile_photo": null,
         "is_shortlisted": false,
-        "created_at": "2025-10-03T14:02:02.605341",
-        "updated_at": "2025-10-03T14:02:02.605342"
+        "created_at": "2025-10-03T14:02:31.104439",
+        "updated_at": "2025-10-03T14:02:31.104440"
       },
-      "timestamp": "2025-10-03T14:02:02.661635"
+      "timestamp": "2025-10-03T14:02:31.148444"
     },
     "get_all_job_postings": {
       "success": true,
-      "details": "Status: 200, Job postings count: 0",
-      "response_data": [],
-      "timestamp": "2025-10-03T14:02:02.724816"
+      "details": "Status: 200, Job postings count: 1",
+      "response_data": [
+        {
+          "id": "7d53bb53-a4cf-4510-9ecf-95bd0a63e262",
+          "title": "Test Job 20251003_140202",
+          "company_name": "Test Company",
+          "job_role": "Sales",
+          "location": "Mumbai",
+          "experience_required": "1-3 years",
+          "skills_required": [
+            "Sales",
+            "Communication"
+          ],
+          "job_description": "This is a test job posting for sales role",
+          "salary_range": "40000-60000",
+          "is_active": true,
+          "posted_by": "f094e369-55fc-4af2-bbf0-724b10adca22",
+          "created_at": "2025-10-03T14:02:02.761000",
+          "updated_at": "2025-10-03T14:02:02.761000"
+        }
+      ],
+      "timestamp": "2025-10-03T14:02:31.156962"
     },
     "create_job_posting": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "id": "7d53bb53-a4cf-4510-9ecf-95bd0a63e262",
-        "title": "Test Job 20251003_140202",
+        "id": "64da1840-c7be-4479-a666-41a5890af0f9",
+        "title": "Test Job 20251003_140231",
         "company_name": "Test Company",
         "job_role": "Sales",
         "location": "Mumbai",
@@ -552,17 +643,36 @@
         "salary_range": "40000-60000",
         "is_active": true,
         "posted_by": "f094e369-55fc-4af2-bbf0-724b10adca22",
-        "created_at": "2025-10-03T14:02:02.761157",
-        "updated_at": "2025-10-03T14:02:02.761158"
+        "created_at": "2025-10-03T14:02:31.162199",
+        "updated_at": "2025-10-03T14:02:31.162200"
       },
-      "timestamp": "2025-10-03T14:02:02.814894"
+      "timestamp": "2025-10-03T14:02:31.164801"
     }
   },
   "shop_management": {
     "get_all_shops": {
       "success": true,
-      "details": "Status: 200, Shops count: 3",
+      "details": "Status: 200, Shops count: 4",
       "response_data": [
+        {
+          "id": "8c8cb00e-72d1-4dea-9060-a3473bf1f21d",
+          "name": "Test Shop 20251003_140202",
+          "gst_number": "27AABCS202510031Z5",
+          "phone_number": "9876543214",
+          "address": "Test Address, Mumbai",
+          "deals_with": [
+            "Electronics",
+            "Appliances"
+          ],
+          "owner_name": "Test Owner",
+          "email": "shop_20251003_140202@example.com",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "pincode": "400001",
+          "is_active": true,
+          "created_at": "2025-10-03T14:02:02.889000",
+          "updated_at": "2025-10-03T14:02:02.889000"
+        },
         {
           "id": "9c2a04ce-5c9e-41eb-9740-b88760c30abf",
           "name": "Tech Electronics Hub",
@@ -624,20 +734,20 @@
           "updated_at": "2025-10-03T13:10:50.638000"
         }
       ],
-      "timestamp": "2025-10-03T14:02:02.824586"
+      "timestamp": "2025-10-03T14:02:31.172699"
     },
     "search_shops": {
       "success": true,
       "details": "Status: 200, Results: 0",
       "response_data": [],
-      "timestamp": "2025-10-03T14:02:02.872978"
+      "timestamp": "2025-10-03T14:02:31.223065"
     },
     "shop_statistics": {
       "success": true,
       "details": "Status: 200",
       "response_data": {
-        "total_shops": 3,
-        "active_shops": 3,
+        "total_shops": 4,
+        "active_shops": 4,
         "total_feedback": 0,
         "new_feedback": 0,
         "feedback_breakdown": {
@@ -647,7 +757,31 @@
         },
         "top_deals": [
           {
+            "category": "Electronics",
+            "count": 2
+          },
+          {
+            "category": "Clothing",
+            "count": 1
+          },
+          {
+            "category": "Footwear",
+            "count": 1
+          },
+          {
             "category": "Laptops",
+            "count": 1
+          },
+          {
+            "category": "Groceries",
+            "count": 1
+          },
+          {
+            "category": "Dairy Products",
+            "count": 1
+          },
+          {
+            "category": "Appliances",
             "count": 1
           },
           {
@@ -659,58 +793,22 @@
             "count": 1
           },
           {
-            "category": "Clothing",
-            "count": 1
-          },
-          {
-            "category": "Dairy Products",
-            "count": 1
-          },
-          {
-            "category": "Groceries",
-            "count": 1
-          },
-          {
             "category": "Fresh Vegetables",
-            "count": 1
-          },
-          {
-            "category": "Electronics",
-            "count": 1
-          },
-          {
-            "category": "Footwear",
             "count": 1
           }
         ],
         "recommended_shops": 0,
         "not_recommended_shops": 0
       },
-      "timestamp": "2025-10-03T14:02:02.884769"
+      "timestamp": "2025-10-03T14:02:31.318460"
     },
     "create_shop": {
-      "success": true,
-      "details": "Status: 200",
+      "success": false,
+      "details": "Status: 400",
       "response_data": {
-        "id": "8c8cb00e-72d1-4dea-9060-a3473bf1f21d",
-        "name": "Test Shop 20251003_140202",
-        "gst_number": "27AABCS202510031Z5",
-        "phone_number": "9876543214",
-        "address": "Test Address, Mumbai",
-        "deals_with": [
-          "Electronics",
-          "Appliances"
-        ],
-        "owner_name": "Test Owner",
-        "email": "shop_20251003_140202@example.com",
-        "city": "Mumbai",
-        "state": "Maharashtra",
-        "pincode": "400001",
-        "is_active": true,
-        "created_at": "2025-10-03T14:02:02.889684",
-        "updated_at": "2025-10-03T14:02:02.889685"
+        "detail": "Shop with this GST number already exists"
       },
-      "timestamp": "2025-10-03T14:02:02.962394"
+      "timestamp": "2025-10-03T14:02:31.327040"
     },
     "get_shops_with_feedback": {
       "success": true,
@@ -824,13 +922,36 @@
           "neutral_feedbacks": 0
         }
       ],
-      "timestamp": "2025-10-03T14:02:02.971667"
+      "timestamp": "2025-10-03T14:02:31.335423"
     }
   },
   "summary": {
-    "total_tests": 26,
-    "passed": 26,
-    "failed": 0,
-    "errors": []
+    "total_tests": 28,
+    "passed": 24,
+    "failed": 4,
+    "errors": [
+      "\u274c vehicle_management - create_vehicle: FAILED - Status: 400",
+      "\u274c vehicle_management - create_driver: FAILED - Status: 400",
+      "\u274c shop_management - create_shop: FAILED - Status: 400",
+      "\u274c security - unauthorized_access: FAILED - Status: 403 (Expected 401)"
+    ]
+  },
+  "security": {
+    "unauthorized_access": {
+      "success": false,
+      "details": "Status: 403 (Expected 401)",
+      "response_data": {
+        "detail": "Not authenticated"
+      },
+      "timestamp": "2025-10-03T14:02:31.342244"
+    },
+    "role_based_access": {
+      "success": true,
+      "details": "Status: 401 (Expected 401/403)",
+      "response_data": {
+        "detail": "Invalid authentication credentials"
+      },
+      "timestamp": "2025-10-03T14:02:31.389232"
+    }
   }
 }
