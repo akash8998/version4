@@ -631,6 +631,10 @@ class WeFMCGAPITester:
             await self.test_create_shop()
             await self.test_get_shops_with_feedback()
             
+            # Security Tests
+            await self.test_unauthorized_access()
+            await self.test_role_based_access()
+            
         except Exception as e:
             logger.error(f"❌ Test suite failed with error: {str(e)}")
             self.test_results['summary']['errors'].append(f"Test suite error: {str(e)}")
